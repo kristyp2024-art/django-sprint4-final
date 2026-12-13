@@ -150,3 +150,7 @@ media/
 
 sent_emails/
 
+
+static/
+static-dev/
+html/
